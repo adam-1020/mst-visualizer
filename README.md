@@ -6,7 +6,8 @@ Generate a random complete weighted graph, compute its **Minimum Spanning Tree**
 ./run.sh 30 42
 ```
 
-![Example MST on 30 vertices](<img width="2683" height="2684" alt="mst" src="https://github.com/user-attachments/assets/d23a7e97-80be-47f7-9735-808efb4a6b4c" />)
+![Example MST on 30 vertices]
+<img width="2683" height="2684" alt="mst" src="https://github.com/user-attachments/assets/39336bed-fd39-4c84-ad5b-8831e795a147" />
 
 ---
 
